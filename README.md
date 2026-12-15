@@ -1,7 +1,7 @@
 # Pasar Malam Twins — Spot the Difference
 
 [![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![rank](https://makefun/badge/best-spot-the-difference-game-20261215-0400/akhmadabid123-source/makefun-spot-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/akhmadabid123-source/makefun-spot-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard)
 [![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/akhmadabid123-source/makefun-spot-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 Two twin night-market stalls under the lanterns — find every change before
