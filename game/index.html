@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pasar Malam Twins — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <div id="brand">
+      <div id="game-title">PASAR MALAM TWINS</div>
+      <div id="level-label">Level 1 · Night Market</div>
+    </div>
+    <div id="found-counter">FOUND 0/7 · <span id="remain-count">7 REMAIN</span></div>
+    <div id="timer-wrap">
+      <div id="timer-bar-track"><div id="timer-bar"></div></div>
+      <div id="timer-text">3:00</div>
+    </div>
+    <div id="score-box">
+      <div id="score-label">SCORE <span id="score-value">0</span></div>
+      <div id="combo-label">COMBO ×1</div>
+    </div>
+    <div id="hud-buttons">
+      <button id="hint-button" type="button">💡 Hint (3)</button>
+      <button id="pause-button" type="button">⏸ Pause</button>
+      <button id="mute-button" type="button">🔊</button>
+      <button id="map-button" type="button">🗺 Map</button>
+    </div>
+  </header>
+
+  <main id="stage">
+    <section id="play-view">
+      <div class="panel-wrap">
+        <div class="panel-tag">A</div>
+        <canvas id="panel-a" width="600" height="440"></canvas>
+      </div>
+      <div class="panel-wrap">
+        <div class="panel-tag">B</div>
+        <canvas id="panel-b" width="600" height="440"></canvas>
+      </div>
+      <div id="overlay" class="hidden">
+        <div id="overlay-card">
+          <div id="overlay-stars">★★★</div>
+          <h2 id="overlay-title">Level Complete!</h2>
+          <p id="overlay-detail">Score 0 · Time 0:00</p>
+          <div id="overlay-buttons">
+            <button id="next-button" type="button">▶ Next Level</button>
+            <button id="replay-button" type="button">↻ Replay</button>
+            <button id="overlay-map-button" type="button">🗺 Level Map</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="map-view" class="hidden">
+      <h2 id="map-title">🏮 Campaign — Twelve Twin Stalls</h2>
+      <div id="level-grid"></div>
+      <div id="mode-row">
+        <button id="blitz-button" type="button">⚡ BLITZ 60s — chain scenes, +8s per find</button>
+        <button id="zen-button" type="button">🌿 ZEN — no timer, no penalty</button>
+      </div>
+      <p id="map-note">Clear a stall to unlock the next. Hard stalls hide 8–10 smaller changes.</p>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div id="progress-dots"></div>
+    <div id="help-line">Click a difference on either panel · Arrow keys + Enter mark · H = hint · P = pause · M = mute</div>
+  </footer>
+</div>
+<script src="js/scenes.js"></script>
+<script src="js/differences.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/input.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
